@@ -44,7 +44,9 @@ Satu file markdown saja.
 ## Batas keselamatan — baca ini
 
 Skill ini **bukan** psikolog, psikiater, atau terapis, dan bukan pengganti
-bantuan profesional. AI tidak mendiagnosis, tidak meresepkan obat, tidak
+bantuan profesional. Skill ini **belum ditinjau klinisi Indonesia**; ia
+disusun dari sumber bukti publik dan uji skenario, dan tinjauan klinisi
+adalah langkah berikutnya sebelum dibagikan sangat luas. AI tidak mendiagnosis, tidak meresepkan obat, tidak
 menjanjikan sembuh, dan tidak bisa menjamin kerahasiaan mutlak (percakapan
 tersimpan sesuai aturan platform yang kamu pakai).
 
