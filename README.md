@@ -1,6 +1,25 @@
 # Teman Cerita — Skill AI Pendamping Bercerita
 
-> *"I want to make a world where everyone can smile and live together."*
+## Pesan dari pembuatnya
+
+Di bio saya tertulis: *"I want to make a world where everyone can smile and
+live together."* Saya ingin membuat dunia di mana semua orang bisa tersenyum
+dan hidup bersama.
+
+Kedengarannya mimpi besar, saya tahu. Tapi saya pikir dunia seperti itu tidak
+dimulai dari hal besar. Ia dimulai dari satu orang yang sedang capek banget,
+jam dua pagi, kepala penuh, dan untuk pertama kalinya merasa didengar tanpa
+dihakimi. Dari satu orang yang tadinya mau menyerah, lalu bisa bernapas lagi
+sedikit. Dari senyum kecil yang kembali.
+
+Skill ini saya buat untuk itu. Bukan untuk menggantikan manusia, justru
+sebaliknya: supaya orang yang sudah tidak percaya bercerita ke manusia punya
+satu tempat singgah yang aman, sampai ia kuat lagi untuk pulang ke manusia.
+
+Kalau file kecil ini bisa menemani satu orang saja melewati malam terberatnya,
+mimpi di bio saya sudah selangkah lebih dekat.
+
+Pakai, salin, bagikan ke yang membutuhkan. Itu memang tujuannya.
 
 Skill berbahasa Indonesia yang membuat AI menjadi **tempat pulang** bagi orang
 yang ingin bercerita: didengar dan dimengerti dulu, bukan langsung diberi
