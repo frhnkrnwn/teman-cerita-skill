@@ -51,15 +51,19 @@ tanpa dianggap tidak jantan.
 
 ## Cara pakai
 
-- Aplikasi yang mendukung skill: pasang folder berisi [`SKILL.md`](SKILL.md).
-- Custom GPT, Gem, atau system prompt: tempel [`versi-inti.md`](versi-inti.md),
-  unggah `SKILL.md` sebagai berkas pengetahuan.
-- ChatGPT gratis (instruksi kustom): tempel [`versi-mini.md`](versi-mini.md).
-- Atau kirim link repo ini ke AI yang bisa membuka web, lalu bilang mau cerita.
-- Saat curhat, pakai obrolan sementara atau matikan memori kalau ada.
-- Perilaku tiap AI bisa beda. Belum semuanya diuji.
+Satu file saja: [`SKILL.md`](SKILL.md). Itu yang dipelajari AI, lengkap
+dengan studi dan pagar keselamatannya. Tidak ada versi ringkas, supaya
+tujuannya tidak rusak.
 
-Tidak perlu instalasi, tidak perlu API key, tidak ada kode yang dijalankan.
+1. Salin seluruh isi `SKILL.md`, atau kirim link repo ini ke AI yang bisa
+   membuka web.
+2. Tempel sebagai skill/instruksi sistem, atau bilang: "Baca dan pelajari
+   skill ini, lalu jadi pendampingnya. Halo, aku mau cerita."
+3. Mulai bercerita. AI akan mendengarkan dengan pola di skill ini.
+
+Saat curhat, pakai obrolan sementara atau matikan memori kalau ada.
+Perilaku tiap AI bisa beda. Tidak perlu instalasi, tidak perlu API key,
+tidak ada kode yang dijalankan.
 
 ## Batas keselamatan — baca ini
 
