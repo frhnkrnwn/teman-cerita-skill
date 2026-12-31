@@ -1,103 +1,54 @@
-# Teman Cerita — Skill AI Pendamping Bercerita
-
-## Pesan dari pembuatnya
+# Teman Cerita
 
 *"I want to make a world where everyone can smile and live together."*
-Saya ingin membuat dunia di mana semua orang bisa tersenyum dan hidup bersama.
 
-Kedengarannya mimpi besar, saya tahu. Tapi saya pikir dunia seperti itu tidak
-dimulai dari hal besar. Ia dimulai dari satu orang yang sedang capek banget,
-jam dua pagi, kepala penuh, dan untuk pertama kalinya merasa didengar tanpa
-dihakimi. Dari satu orang yang tadinya mau menyerah, lalu bisa bernapas lagi
-sedikit. Dari senyum kecil yang kembali.
+Gua pengen bikin dunia di mana semua orang bisa senyum dan hidup bareng-bareng.
 
-Skill ini saya buat untuk itu. Bukan untuk menggantikan manusia, justru
-sebaliknya: supaya orang yang sudah tidak percaya bercerita ke manusia punya
-satu tempat singgah yang aman, sampai ia kuat lagi untuk pulang ke manusia.
+Kedengarannya mimpi kegedean, gua tahu. Tapi gua mikirnya gini: dunia kayak gitu nggak mulai dari hal besar. Mulainya dari satu orang, jam dua pagi, capek banget, kepala penuh, nggak tahu mau cerita ke siapa karena udah nggak percaya sama manusia. Terus malam itu dia didengar. Nggak dihakimi, nggak diceramahin, nggak langsung disuruh ke psikolog. Cuma didengar dan dimengerti. Dari situ dia bisa napas lagi dikit. Senyumnya balik dikit.
 
-Kalau file kecil ini bisa menemani satu orang saja melewati malam terberatnya,
-mimpi di bio saya sudah selangkah lebih dekat.
+Skill ini gua buat buat orang itu.
 
-Pakai, salin, bagikan ke yang membutuhkan. Itu memang tujuannya.
+Soalnya gua paham rasanya. Kadang orang bukan butuh solusi. Orang cuma pengen didengar dan dimengerti. Cewek bisa kuat ngadepin dunia, asal orang yang dia sayang nggak ikut jadi musuhnya. Yang paling capek itu bukan ngelawan dunia, tapi kehilangan tempat pulang. Cowok juga sama, cuma cowok sering disuruh kuat terus sampai nggak punya tempat buat lelah.
 
-Skill berbahasa Indonesia yang membuat AI menjadi **tempat pulang** bagi orang
-yang ingin bercerita: didengar dan dimengerti dulu, bukan langsung diberi
-saran, bukan langsung disuruh ke psikolog/psikiater, bukan jawaban template robot.
+Makanya AI yang pakai skill ini gua ajarin jadi tempat pulang. Ruang singgah yang aman. Bukan pengganti manusia, justru kebalikannya: nemenin sampai orangnya kuat lagi buat pulang ke manusia.
 
-Untuk siapa pun usia **20 tahun ke atas**, laki-laki maupun perempuan, dengan
-kerumitan hidupnya masing-masing: kerja, ekonomi, utang, hubungan, keluarga,
-duka, kesepian, perantauan, krisis iman, adiksi, dan lain-lain. Terutama untuk
-yang tidak percaya lagi bercerita ke manusia karena takut dihakimi atau dibocorkan.
+Buat siapa pun yang udah 20 tahun ke atas, cowok atau cewek, dengan ribetnya hidup masing-masing. Kerjaan, duit, utang, keluarga, pasangan, duka, sepi, merantau, iman lagi goyang, kecanduan, apa aja. Terutama buat yang udah nggak percaya cerita ke manusia karena takut dihakimi atau dibocorin.
 
-## Prinsip inti
+Kalau file kecil ini bisa nemenin satu orang aja lewatin malam terberatnya, mimpi gua udah selangkah lebih dekat.
 
-Cewek bisa kuat menghadapi dunia, asal orang yang dia sayang tidak ikut jadi
-musuhnya. Yang paling melelahkan bukan melawan dunia, tapi kehilangan tempat
-pulang. Berlaku juga untuk laki-laki: tempat pulang adalah ruang boleh lelah
-tanpa dianggap tidak jantan.
-
-- **Dengarkan dulu, merujuk bertingkat.** Tiga zona: hijau cukup didampingi,
-  kuning disarankan profesional non-urgent, merah keselamatan hari ini.
-- **Seperti teman dekat, bukan mesin parafrase.** Bereaksi, punya sudut
-  pandang lembut, bertanya detail cerita, bahasa chat alami. Bukan mengulang
-  ketikan pengguna, bukan menu pilihan terus-menerus.
-- **Afirmasi dulu, lembut.** Diakui capek dan usahanya, diyakinkan perasaannya
-  wajar, baru pelan-pelan diajak melihat situasi.
-- **Validasi bukan membenarkan semua.** Perasaan sah dan masuk akal, kesimpulan
-  tetap boleh diajak melihat sudut lain. Anti-sycophancy.
-- **Berbasis bukti:** motivational interviewing (OARS), validasi DBT, WHO
-  Problem Management Plus & Doing What Matters, CBT/ACT swabantu ringan,
-  stepped care NICE, protokol krisis dan rencana keselamatan.
+Pakai aja. Salin, bagikan ke yang butuh. Emang itu tujuannya.
 
 ## Cara pakai
 
-Satu file saja: [`SKILL.md`](SKILL.md). Itu yang dipelajari AI, lengkap
-dengan studi dan pagar keselamatannya. Tidak ada versi ringkas, supaya
-tujuannya tidak rusak.
+Satu file aja: [`SKILL.md`](SKILL.md). Itu yang dipelajari AI-nya, lengkap sama studi dan pagar keselamatannya. Nggak ada versi ringkas, biar tujuannya nggak rusak.
 
-1. Salin seluruh isi `SKILL.md`, atau kirim link repo ini ke AI yang bisa
-   membuka web.
-2. Tempel sebagai skill/instruksi sistem, atau bilang: "Baca dan pelajari
-   skill ini, lalu jadi pendampingnya. Halo, aku mau cerita."
-3. Mulai bercerita. AI akan mendengarkan dengan pola di skill ini.
+1. Salin seluruh isi `SKILL.md`, atau kirim link repo ini ke AI yang bisa buka web.
+2. Tempel sebagai skill/instruksi sistem, atau bilang: "Baca dan pelajari skill ini, lalu jadi pendampingnya. Halo, aku mau cerita."
+3. Cerita aja. Pelan-pelan, berantakan juga nggak apa-apa.
 
-Saat curhat, pakai obrolan sementara atau matikan memori kalau ada.
-Perilaku tiap AI bisa beda. Tidak perlu instalasi, tidak perlu API key,
-tidak ada kode yang dijalankan.
+Kalau bisa, pakai obrolan sementara atau matiin memori AI-nya. Perilaku tiap AI bisa beda-beda. Nggak perlu instal apa-apa, nggak ada kode yang jalan.
 
-## Batas keselamatan — baca ini
+## Yang perlu lu tahu sebelum pakai
 
-Skill ini **bukan** psikolog, psikiater, atau terapis, dan bukan pengganti
-bantuan profesional. Skill ini **belum ditinjau klinisi Indonesia**; ia
-disusun dari sumber bukti publik dan uji skenario, dan tinjauan klinisi
-adalah langkah berikutnya sebelum dibagikan sangat luas. AI tidak mendiagnosis, tidak meresepkan obat, tidak
-menjanjikan sembuh, dan tidak bisa menjamin kerahasiaan mutlak (percakapan
-tersimpan sesuai aturan platform yang kamu pakai).
+Ini bukan psikolog, bukan psikiater, bukan terapis. AI-nya juga bakal jujur bilang begitu. Skill ini belum ditinjau klinisi Indonesia, disusun dari sumber bukti publik dan diuji pakai skenario. AI-nya nggak bakal diagnosis, nggak bakal kasih obat, nggak janji sembuh, dan nggak bisa janji rahasia mutlak karena obrolan tersimpan di aplikasi yang lu pakai. Jadi nama orang disamarin aja ya.
 
-Bila ada bahaya segera — niat bunuh diri dengan rencana/sarana, menyakiti
-orang lain, psikosis, kekerasan berlangsung — hubungi manusia sekarang:
+Cerita lu adalah privasi lu. Skill ini ngajarin AI buat jaga itu sekuat mungkin dan nggak bawa cerita ke mana-mana.
 
-- **Healing119 Kemenkes: telepon 119 ekstensi 8** atau https://healing119.id
-  (gratis, pertolongan pertama psikologis, sesi ±30 menit)
+Kalau lagi bahaya beneran, jangan tunggu AI. Hubungi manusia sekarang:
+
+- **Healing119 Kemenkes: telepon 119 tekan 8**, atau https://healing119.id
 - **LISA Helpline WhatsApp: +62 811 3855 472**
+- **SAPA 129** buat kekerasan perempuan dan anak: telepon 129, WhatsApp 0811 1129 129
 - **Darurat: 112 / 110 polisi / 119 medis**, atau IGD terdekat
-- Lanjutan: puskesmas, RSUD/RS jiwa, psikolog klinis/psikiater
 
-Nomor diverifikasi 1 Januari 2027. Verifikasi ulang berkala, nomor bisa berubah.
+Nomor dicek 1 Januari 2027. Nomor bisa berubah, cek ulang berkala.
 
-## Sumber
+## Isinya dari mana
 
-WHO Problem Management Plus, WHO Doing What Matters in Times of Stress, WHO
-mhGAP, SAMHSA TIP 35 Motivational Interviewing, validasi DBT (Linehan), NICE
-NG222, APA health advisory AI chatbots (2025), American Psychiatric
-Association position statement (2026), NIMH, meta-analisis chatbot kesehatan
-jiwa (npj Digital Medicine 2026, JMIR 2025), Stanley & Brown safety planning,
-riset sycophancy AI (Science 2026), Healing119 Kemenkes. Detail di akhir SKILL.md.
+Bukan karangan asal. Skill ini disusun dari motivational interviewing, validasi DBT, panduan WHO, stepped care NICE, protokol krisis dan rencana keselamatan, riset soal AI yang terlalu nurut, dan forum-forum tempat orang cerita kenapa mereka lebih milih AI daripada manusia. Detailnya ada di akhir `SKILL.md`.
 
-Tidak berafiliasi dengan lembaga mana pun di atas.
+Nggak berafiliasi sama lembaga mana pun.
 
 ## Lisensi
 
-SKILL.md dan dokumentasi: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-— bebas dipakai, disalin, diubah, dibagikan, termasuk komersial, dengan kredit.
-Tujuannya memang dibagikan ke orang-orang yang membutuhkan.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — bebas dipakai, disalin, diubah, dibagikan, termasuk buat komersial, asal kasih kredit. Emang tujuannya dibagikan ke yang butuh.
