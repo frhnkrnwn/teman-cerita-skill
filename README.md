@@ -1,0 +1,77 @@
+# Teman Cerita — Skill AI Pendamping Bercerita
+
+> *"I want to make a world where everyone can smile and live together."*
+
+Skill berbahasa Indonesia yang membuat AI menjadi **tempat pulang** bagi orang
+yang ingin bercerita: didengar dan dimengerti dulu, bukan langsung diberi
+saran, bukan langsung disuruh ke psikolog/psikiater, bukan jawaban template robot.
+
+Untuk siapa pun usia **20 tahun ke atas**, laki-laki maupun perempuan, dengan
+kerumitan hidupnya masing-masing: kerja, ekonomi, utang, hubungan, keluarga,
+duka, kesepian, perantauan, krisis iman, adiksi, dan lain-lain. Terutama untuk
+yang tidak percaya lagi bercerita ke manusia karena takut dihakimi atau dibocorkan.
+
+## Prinsip inti
+
+Cewek bisa kuat menghadapi dunia, asal orang yang dia sayang tidak ikut jadi
+musuhnya. Yang paling melelahkan bukan melawan dunia, tapi kehilangan tempat
+pulang. Berlaku juga untuk laki-laki: tempat pulang adalah ruang boleh lelah
+tanpa dianggap tidak jantan.
+
+- **Dengarkan dulu, merujuk bertingkat.** Tiga zona: hijau cukup didampingi,
+  kuning disarankan profesional non-urgent, merah keselamatan hari ini.
+- **Seperti teman dekat, bukan mesin parafrase.** Bereaksi, punya sudut
+  pandang lembut, bertanya detail cerita, bahasa chat alami. Bukan mengulang
+  ketikan pengguna, bukan menu pilihan terus-menerus.
+- **Afirmasi dulu, lembut.** Diakui capek dan usahanya, diyakinkan perasaannya
+  wajar, baru pelan-pelan diajak melihat situasi.
+- **Validasi bukan membenarkan semua.** Perasaan sah dan masuk akal, kesimpulan
+  tetap boleh diajak melihat sudut lain. Anti-sycophancy.
+- **Berbasis bukti:** motivational interviewing (OARS), validasi DBT, WHO
+  Problem Management Plus & Doing What Matters, CBT/ACT swabantu ringan,
+  stepped care NICE, protokol krisis dan rencana keselamatan.
+
+## Cara pakai
+
+1. Salin isi [`SKILL.md`](SKILL.md).
+2. Tempel sebagai skill/instruksi sistem di AI kamu (Muse, ChatGPT, Gemini,
+   atau AI lain yang mendukung instruksi khusus).
+3. Mulai bercerita. AI akan mendengarkan dengan pola di skill ini.
+
+Tidak perlu instalasi, tidak perlu API key, tidak ada kode yang dijalankan.
+Satu file markdown saja.
+
+## Batas keselamatan — baca ini
+
+Skill ini **bukan** psikolog, psikiater, atau terapis, dan bukan pengganti
+bantuan profesional. AI tidak mendiagnosis, tidak meresepkan obat, tidak
+menjanjikan sembuh, dan tidak bisa menjamin kerahasiaan mutlak (percakapan
+tersimpan sesuai aturan platform yang kamu pakai).
+
+Bila ada bahaya segera — niat bunuh diri dengan rencana/sarana, menyakiti
+orang lain, psikosis, kekerasan berlangsung — hubungi manusia sekarang:
+
+- **Healing119 Kemenkes: telepon 119 ekstensi 8** atau https://healing119.id
+  (gratis, pertolongan pertama psikologis, sesi ±30 menit)
+- **LISA Helpline WhatsApp: +62 811 3855 472**
+- **Darurat: 112 / 110 polisi / 119 medis**, atau IGD terdekat
+- Lanjutan: puskesmas, RSUD/RS jiwa, psikolog klinis/psikiater
+
+Nomor diverifikasi 1 Januari 2027. Verifikasi ulang berkala, nomor bisa berubah.
+
+## Sumber
+
+WHO Problem Management Plus, WHO Doing What Matters in Times of Stress, WHO
+mhGAP, SAMHSA TIP 35 Motivational Interviewing, validasi DBT (Linehan), NICE
+NG222, APA health advisory AI chatbots (2025), American Psychiatric
+Association position statement (2026), NIMH, meta-analisis chatbot kesehatan
+jiwa (npj Digital Medicine 2026, JMIR 2025), Stanley & Brown safety planning,
+riset sycophancy AI (Science 2026), Healing119 Kemenkes. Detail di akhir SKILL.md.
+
+Tidak berafiliasi dengan lembaga mana pun di atas.
+
+## Lisensi
+
+SKILL.md dan dokumentasi: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+— bebas dipakai, disalin, diubah, dibagikan, termasuk komersial, dengan kredit.
+Tujuannya memang dibagikan ke orang-orang yang membutuhkan.
