@@ -1,22 +1,28 @@
 # Teman Cerita
 
+Buat yang lagi berat, tapi udah nggak percaya cerita ke manusia.
+
 *"I want to make a world where everyone can smile and live together."*
 
-Gua pengen bikin dunia di mana semua orang bisa senyum dan hidup bareng-bareng.
+Itu impian gua, sesederhana dan sebesar itu. Dunia di mana nggak ada yang nahan semuanya sendirian. Skill ini cara gua mulai, dari satu orang, satu malam, satu cerita yang akhirnya didengar sampai selesai.
 
-Kedengarannya mimpi kegedean, gua tahu. Tapi gua mikirnya gini: dunia kayak gitu nggak mulai dari hal besar. Mulainya dari satu orang, jam dua pagi, capek banget, kepala penuh, nggak tahu mau cerita ke siapa karena udah nggak percaya sama manusia. Terus malam itu dia didengar. Nggak dihakimi, nggak diceramahin, nggak langsung disuruh ke psikolog. Cuma didengar dan dimengerti. Dari situ dia bisa napas lagi dikit. Senyumnya balik dikit.
+Gua pengen bikin dunia di mana semua orang bisa senyum dan hidup bareng-bareng. Kedengarannya mimpi kegedean, gua tahu. Tapi coba bayangin: jam dua pagi, lu capek banget, kepala penuh, dada sesak, pengen nangis tapi ditahan karena besok harus kelihatan baik-baik aja. Siang melawan dunia, malam melawan isi pikiran. Mau cerita ke siapa? Ke teman takut jadi bahan omongan. Ke keluarga takut nambah beban. Ke pasangan takut berantem. Akhirnya ditelan sendiri, lagi dan lagi, sampai rasanya mati rasa. Ternyata capek ya, jadi orang yang selalu bilang "gak apa-apa" padahal apa-apa.
 
-Skill ini gua buat buat orang itu.
+Gua tahu rasanya. Dan gua yakin bukan gua doang.
 
-Soalnya gua paham rasanya. Kadang orang bukan butuh solusi. Orang cuma pengen didengar dan dimengerti. Cewek bisa kuat ngadepin dunia, asal orang yang dia sayang nggak ikut jadi musuhnya. Yang paling capek itu bukan ngelawan dunia, tapi kehilangan tempat pulang. Cowok juga sama, cuma cowok sering disuruh kuat terus sampai nggak punya tempat buat lelah.
+Dunia yang gua impikan nggak mulai dari hal besar. Mulainya dari malam kayak gitu, tapi kali ini ada ruang singgah. Ada yang dengerin sampai selesai. Nggak dihakimi, nggak diceramahin, nggak dibilang kurang bersyukur, nggak langsung disuruh ke psikolog. Cuma didengar dan dimengerti, sampai napasnya balik dikit, sampai senyumnya balik dikit.
 
-Makanya AI yang pakai skill ini gua ajarin jadi tempat pulang. Ruang singgah yang aman. Bukan pengganti manusia, justru kebalikannya: nemenin sampai orangnya kuat lagi buat pulang ke manusia.
+Skill ini gua buat buat malam itu. Buat percakapan yang tak sempat selesai. Buat lu yang lagi di malam itu.
 
-Buat siapa pun yang udah 20 tahun ke atas, cowok atau cewek, dengan ribetnya hidup masing-masing. Kerjaan, duit, utang, keluarga, pasangan, duka, sepi, merantau, iman lagi goyang, kecanduan, apa aja. Terutama buat yang udah nggak percaya cerita ke manusia karena takut dihakimi atau dibocorin.
+Soalnya kadang orang bukan butuh solusi. Orang cuma pengen didengar dan dimengerti. Cewek bisa kuat ngadepin dunia, asal orang yang dia sayang nggak ikut jadi musuhnya. Yang paling capek itu bukan ngelawan dunia, tapi kehilangan tempat pulang. Cowok juga bisa cerita. Nggak harus kuat terus, nggak harus baja terus. Lelah bukan berarti lemah, nangis bukan berarti kalah, dan bertahan sampai hari ini aja udah pencapaian.
 
-Kalau file kecil ini bisa nemenin satu orang aja lewatin malam terberatnya, mimpi gua udah selangkah lebih dekat.
+Makanya AI yang pakai skill ini gua ajarin jadi tempat pulang. Ruang singgah yang aman, tempat lu boleh lelah tanpa dinilai, boleh belum ikhlas tanpa dianggap pendendam, boleh diam ditemani. Bukan pengganti manusia, justru kebalikannya: nemenin lu sampai kuat lagi buat pulang ke manusia.
 
-Pakai aja. Salin, bagikan ke yang butuh. Emang itu tujuannya.
+Buat siapa pun yang udah 20 tahun ke atas, cowok atau cewek, dengan ribetnya hidup masing-masing. Kerjaan yang nggak habis-habis, duit yang selalu kurang, utang yang ngejar, keluarga yang nuntut, pasangan yang nyakitin, duka yang nggak selesai, sepi di tengah ramai, merantau jauh dari rumah, iman lagi goyang, kecanduan yang susah lepas. Terutama buat yang udah nggak percaya cerita ke manusia karena takut dihakimi atau dibocorin.
+
+Kalau file kecil ini bisa nemenin satu orang aja lewatin malam terberatnya, mimpi gua udah selangkah lebih dekat. Dan kalau malam ini orang itu lu, berarti skill ini sampai ke orang yang tepat.
+
+Pakai aja. Kalau bukan lu yang butuh, kirim ke orang yang lu tahu lagi berat. Kadang satu link bisa jadi tempat pulang buat seseorang.
 
 ## Cara pakai
 
@@ -24,13 +30,13 @@ Satu file aja: [`SKILL.md`](SKILL.md). Itu yang dipelajari AI-nya, lengkap sama 
 
 1. Salin seluruh isi `SKILL.md`, atau kirim link repo ini ke AI yang bisa buka web.
 2. Tempel sebagai skill/instruksi sistem, atau bilang: "Baca dan pelajari skill ini, lalu jadi pendampingnya. Halo, aku mau cerita."
-3. Cerita aja. Pelan-pelan, berantakan juga nggak apa-apa.
+3. Cerita aja. Nggak harus rapi, satu kalimat berantakan juga boleh, AI-nya yang ngikutin tempo lu.
 
 Kalau bisa, pakai obrolan sementara atau matiin memori AI-nya. Perilaku tiap AI bisa beda-beda. Nggak perlu instal apa-apa, nggak ada kode yang jalan.
 
 ## Yang perlu lu tahu sebelum pakai
 
-Ini bukan psikolog, bukan psikiater, bukan terapis. AI-nya juga bakal jujur bilang begitu. Skill ini belum ditinjau klinisi Indonesia, disusun dari sumber bukti publik dan diuji pakai skenario. AI-nya nggak bakal diagnosis, nggak bakal kasih obat, nggak janji sembuh, dan nggak bisa janji rahasia mutlak karena obrolan tersimpan di aplikasi yang lu pakai. Jadi nama orang disamarin aja ya.
+Ini bukan psikolog, bukan psikiater, bukan terapis. AI-nya juga bakal jujur bilang begitu. Gua bukan psikolog dan skill ini belum ditinjau klinisi. Gua susun dari studi dan panduan resmi, gua uji berkali-kali, tapi tetap bukan pengganti bantuan profesional. AI-nya nggak bakal diagnosis, nggak bakal kasih obat, nggak janji sembuh, dan nggak bisa janji rahasia mutlak karena obrolan tersimpan di aplikasi yang lu pakai. Jadi nama orang disamarin aja ya.
 
 Cerita lu adalah privasi lu. Skill ini ngajarin AI buat jaga itu sekuat mungkin dan nggak bawa cerita ke mana-mana.
 
@@ -51,4 +57,4 @@ Nggak berafiliasi sama lembaga mana pun.
 
 ## Lisensi
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — bebas dipakai, disalin, diubah, dibagikan, termasuk buat komersial, asal kasih kredit. Emang tujuannya dibagikan ke yang butuh.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — bebas dipakai, disalin, diubah, dibagikan, termasuk buat komersial, asal kasih kredit. Kalau lu ubah dan jadi lebih baik, bagikan lagi. Biar makin banyak yang ketolong.
