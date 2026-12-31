@@ -2,9 +2,8 @@
 
 ## Pesan dari pembuatnya
 
-Di bio saya tertulis: *"I want to make a world where everyone can smile and
-live together."* Saya ingin membuat dunia di mana semua orang bisa tersenyum
-dan hidup bersama.
+*"I want to make a world where everyone can smile and live together."*
+Saya ingin membuat dunia di mana semua orang bisa tersenyum dan hidup bersama.
 
 Kedengarannya mimpi besar, saya tahu. Tapi saya pikir dunia seperti itu tidak
 dimulai dari hal besar. Ia dimulai dari satu orang yang sedang capek banget,
