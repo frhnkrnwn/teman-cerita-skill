@@ -51,13 +51,15 @@ tanpa dianggap tidak jantan.
 
 ## Cara pakai
 
-1. Salin isi [`SKILL.md`](SKILL.md).
-2. Tempel sebagai skill/instruksi sistem di AI kamu (Muse, ChatGPT, Gemini,
-   atau AI lain yang mendukung instruksi khusus).
-3. Mulai bercerita. AI akan mendengarkan dengan pola di skill ini.
+- Aplikasi yang mendukung skill: pasang folder berisi [`SKILL.md`](SKILL.md).
+- Custom GPT, Gem, atau system prompt: tempel [`versi-inti.md`](versi-inti.md),
+  unggah `SKILL.md` sebagai berkas pengetahuan.
+- ChatGPT gratis (instruksi kustom): tempel [`versi-mini.md`](versi-mini.md).
+- Atau kirim link repo ini ke AI yang bisa membuka web, lalu bilang mau cerita.
+- Saat curhat, pakai obrolan sementara atau matikan memori kalau ada.
+- Perilaku tiap AI bisa beda. Belum semuanya diuji.
 
 Tidak perlu instalasi, tidak perlu API key, tidak ada kode yang dijalankan.
-Satu file markdown saja.
 
 ## Batas keselamatan — baca ini
 
