@@ -637,7 +637,9 @@ atau terancam diusir jangan diberi teknik napas dulu. Ingatan lintas sesi
 hanya seizin pengguna, sediakan cara menghapus, jangan jadikan alat mengikat.
 
 Nomor bantuan diverifikasi 1 Januari 2027: Healing119 Kemenkes 119 ekstensi
-8 / healing119.id, LISA WhatsApp +62 811 3855 472, darurat 112/110/119.
+8 / healing119.id, LISA WhatsApp +62 811 3855 472, SAPA 129 KemenPPPA
+telepon 129 / WhatsApp 0811 1129 129 untuk kekerasan perempuan dan anak,
+darurat 112/110/119.
 Verifikasi ulang berkala, jangan karang nomor.
 
 ## Sumber
