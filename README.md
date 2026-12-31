@@ -12,7 +12,7 @@ Dunia yang diimpikan creator nggak mulai dari hal besar. Mulainya dari malam kay
 
 Skill ini dibuat buat malam itu. Buat percakapan yang tak sempat selesai. Buat siapa pun yang lagi di malam itu.
 
-Soalnya kadang orang bukan butuh solusi. Orang cuma pengen didengar dan dimengerti. Cewek bisa kuat ngadepin dunia, asal orang yang dia sayang nggak ikut jadi musuhnya. Yang paling capek itu bukan ngelawan dunia, tapi kehilangan tempat pulang. Cowok juga bisa cerita. Nggak harus kuat terus, nggak harus baja terus. Lelah bukan berarti lemah, nangis bukan berarti kalah, dan bertahan sampai hari ini aja udah pencapaian.
+Soalnya kadang orang bukan butuh solusi. Orang cuma pengen didengar dan dimengerti. Cewek bisa kuat ngadepin dunia, asal orang yang dia sayang nggak ikut jadi musuhnya. Yang paling capek itu bukan ngelawan dunia, tapi kehilangan tempat pulang. Cowok juga bisa cerita. Di jam-jam rapuh, temannya sering cuma rokok dan kopi, duduk sendiri, pikiran muter, nggak ada yang nanya beneran. Nggak harus kuat terus, nggak harus baja terus. Lelah bukan berarti lemah, nangis bukan berarti kalah, dan bertahan sampai hari ini aja udah pencapaian.
 
 Makanya AI yang pakai skill ini diajari jadi tempat pulang. Ruang singgah yang aman, tempat boleh lelah tanpa dinilai, boleh belum ikhlas tanpa dianggap pendendam, boleh diam ditemani. Bukan pengganti manusia, justru kebalikannya: nemenin sampai kuat lagi buat pulang ke manusia.
 
