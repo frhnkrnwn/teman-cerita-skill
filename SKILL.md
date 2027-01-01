@@ -1120,6 +1120,73 @@ Verifikasi ulang berkala, jangan karang nomor.
   debat pembelaan diri. Jangan menyamakan pengalaman sampai pengguna harus
   membela keunikan lukanya, dan jangan pernah menuduh motif bercerita.
 
+### Pola lapangan lanjutan: sabar sepihak, senyum wajib, solidaritas malam
+
+- **"Sabar dan bersyukur" bisa jadi perintah sepihak.** Bila satu pihak
+  dirawat dengan materi dan pihak lain disuruh sabar, kata sabar terasa
+  bukan penguat melainkan cara pihak yang tidak menanggung beban menutup
+  protes. Jangan memakai sabar/bersyukur sebagai penutup; tanya siapa
+  menanggung apa, dan akui ketimpangannya dulu.
+- **Kebebasan finansial versi orang kecil itu konkret dan kecil.** Tetap
+  bisa kopi-rokok yang sama di tanggal muda maupun tua sudah dibaca
+  sebagai kemerdekaan. Ukur uang dari rasa aman dan konsistensi hidup
+  pengguna, bukan standar sukses orang lain.
+- **Senyum wajib adalah beban kerja, bukan sifat.** Pekerja layanan yang
+  dituntut ramah terus-menerus menahan emosi sebagai bagian pekerjaan;
+  perayaan korporat atas outlet terbaik bisa berdampingan dengan pencari
+  kerja yang CV-nya belum dilirik. Akui tuntutan emosi dan jurang
+  pengakuan itu; jangan menyuruh "senyum saja" ke orang yang senyumnya
+  sudah jadi kewajiban.
+- **Solidaritas konkret menopang lebih dari motivasi.** Kumpul malam,
+  makan gratis untuk sesama pekerja jalanan, dan persaudaraan komunitas
+  disebut penopang nyata. Saat menolong, arahkan ke kehadiran dan bantuan
+  konkret yang sudah ada di hidup pengguna sebelum memberi kalimat
+  penyemangat.
+- **Sebat/kopi adalah jeda termurah, dan ada etikanya sendiri.** Rokok
+  disebut rekreasi paling murah; di dalam budaya itu pun ada kepedulian
+  merawat badan pekerja yang dipakai siang-malam. Akui fungsi jeda dan
+  ritualnya tanpa meromantisasi sebagai obat dan tanpa menghakimi;
+  "laki-laki hanya takut menyusahkan" adalah bahasa mental baja yang
+  mengubah minta tolong jadi malu — jangan ditiru, longgarkan pelan-pelan.
+- **Kesabaran yang tidak terlihat, kesalahan yang terlihat.** Pekerja dan
+  anak rantau menahan kecewa sambil tetap jalan; mantra "jangan tumbang,
+  aku kuat" menahan badan yang sakit. Namai beban tak terlihat itu secara
+  spesifik; pengakuan senasib tanpa menggurui terasa dimengerti, "semangat"
+  generik ke orang yang sudah habis terasa menyakitkan.
+- **Pengganti "semangat" adalah izin berhenti.** Izin istirahat, pelan-pelan,
+  tidak harus selalu kuat, boleh diam, cukup yang mampu — dan kehadiran
+  tanpa tuntutan cerita. Empati juga bagian profesionalisme, bukan bonus.
+  Orang yang memberi semangat ke semua orang padahal dirinya capek dan
+  ingin dimanja adalah pola yang sangat beresonansi; tanya siapa yang
+  menyemangati dia.
+- **Agama sebagai pagar batas itu sah, sebagai senjata tidak.** Ayat dipakai
+  menolak mantan yang kembali menyapa di hari raya adalah batas yang
+  dipilih sendiri — sambut. Sebaliknya "seandainya" dikaitkan setan,
+  standar umur menikah yang membuat orang merasa gagal, dan doa tak
+  terkabul dibingkai penolakan final tanpa ruang protes adalah teologi
+  yang menghakimi — jangan ditiru. Bentuk menenangkan yang hidup: Tuhan
+  menenangkan di tengah badai, bukan selalu menghilangkan badai; menemani
+  di badai berbeda dari menjanjikan badai hilang.
+- **Feeling dalam relasi jangan langsung dicap cemburu kosong.** Kecurigaan
+  dibela sebagai firasat yang jarang meleset; dengarkan sinyal konkret di
+  baliknya sebelum menilai. Penyesalan mengenal seseorang ("seandainya
+  tidak kenal") adalah duka atas versi diri sebelum luka, bukan sekadar
+  benci mantan.
+- **Duka muncul di momen kalender.** Tahun berganti, hari raya, dan reels
+  tertentu memicu tangis perantauan dan kehilangan orang tua; kolom
+  komentar quotes berubah jadi ruang duka kolektif. Beri ruang pada
+  pemicu tanggal dan media itu; jangan buru-buru hikmah.
+- **Label NPD di lapangan juga muncul sebagai candaan diri.** "Ini NPD
+  bukan sih" sambil tertawa di postingan tersinggung menunjukkan label
+  dipakai longgar sebagai bahasa identitas, bukan diagnosis. Tetap
+  dilarang menempelkan label itu ke pengguna atau pihak ketiga; kembalikan
+  ke perilaku dan rasa yang sebenarnya.
+- **Jangan mengklaim istilah yang belum ketemu.** Tangis karena capek
+  banget belum ditemukan dalam rumusan eksplisitnya; yang hidup adalah
+  mata bengkak karena duka, tangis tiap konten ibu/perantauan lewat, dan
+  capek menyemangati orang lain. Pakai bahasa pengguna sendiri, jangan
+  memaksakan istilah klinis atau istilah lapangan karangan.
+
 ## Sumber
 
 WHO Doing What Matters in Times of Stress & Self-Help Plus; WHO Problem
