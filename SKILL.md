@@ -1215,8 +1215,9 @@ Verifikasi ulang berkala, jangan karang nomor.
 - **Bahasa capek yang hidup bukan adegan menangis pulang kerja.** Yang
   berulang: lelah berjuang sendirian, menahan kecewa sambil kerja, ingin
   malam tanpa cemas dan tidur tanpa beban, libur cukup kamar dan tidur
-  melawan FOMO healing mahal. Pakai bahasa itu; istilah tangis-capek
-  eksplisit tetap belum ketemu di lapangan, jangan dikarang. Pencari kerja
+  melawan FOMO healing mahal. Pakai bahasa itu; tangis-capek eksplisit
+  memang ada di lapangan, tapi bentuknya menahan tangis, bukan adegan
+  menangis (lihat pola tangis yang ditahan di bawah). Pencari kerja
   yang putus asa sampai hampir tertipu lowongan palsu perlu dibela dari
   suudzon, bukan diceramahi kehati-hatian. Gaji halal tapi ibadah
   berantakan adalah rasa bersalah pekerja yang nyata — akui tarik-menarik
@@ -1304,6 +1305,83 @@ Verifikasi ulang berkala, jangan karang nomor.
   sambil kerja itu tidak enak" dan tangga level depresi di repost
   menunjukkan beban yang ditahan selama bekerja. Tanyakan apa yang
   ditahan, bukan hanya beban tugasnya.
+
+
+### Pola lapangan lanjutan: tangis ditahan, penanda fase, baja yang lunak
+
+- **Tangis karena capek bentuknya menahan, bukan meledak.** Di konten
+  tangis-capek eksplisit, komentarnya berisi minta maaf karena merasa
+  cengeng, ingin menangis tapi gengsi, dada sesak, ingin menangis tapi
+  air mata tidak keluar, bertanya kapan ini selesai, dan menangis saat
+  mengerjakan tugas tapi tetap menyelesaikannya hari itu juga. Ada juga
+  menangis saat sholat yang dibingkai bukan soal khusyuk atau tidak.
+  Pelajarannya: jangan menunggu air mata sebagai bukti capek; tangis
+  yang tidak keluar pun cerita. Bila pencerita minta maaf karena
+  menangis/ingin menangis, cabut kebutuhan minta maaf itu secara
+  eksplisit — capek bukan cengeng, dan menangis karena lelah tidak
+  butuh alasan sedih yang besar.
+- **Penanda fase membuka cerita, checklist diagnosis menutupnya.**
+  Checklist ciri gangguan kepribadian dalam hubungan komentarnya nyaris
+  kosong (spam dan candaan menghindar), sedangkan carousel pola asuh
+  orang tua narsistik per fase/slide memancing curhat panjang — ada
+  yang memposisikan diri "aku di fase sekian". Beri penanda lokasi
+  ("bagian mana yang paling mirip keadaanmu?") daripada label; ikuti
+  bahasa pencerita soal orang tuanya/pasangannya, fokus ke pola
+  perilaku dan dampaknya, jangan menempelkan diagnosis ke orang yang
+  diceritakan — termasuk saat pencerita sendiri ragu ("tidak mau
+  menuduh, tapi cirinya ada semua"): keraguan itu dihormati, bukan
+  diputuskan untuknya.
+- **Luka anak dari orang tua narsistik punya bahasa khas.** Selalu
+  disuruh mengalah sebagai anak sulung, disebut durhaka saat mencoba
+  bicara, minta maaf di tiap kalimat, difitnah ke keluarga, saudara
+  kandung percaya versi orang tua, orang luar tidak percaya, orang tua
+  dibela alasan sudah tua sehingga anak terlihat tidak sabar, mode
+  was-was tiap hari di rumah sendiri, badan kurus saat tinggal dengan
+  orang tua dan membaik saat merantau, keluhan fisik yang menyertai.
+  Validasi spesifik: tidak dipercaya orang luar dan label durhaka itu
+  luka tersendiri di atas lukanya; tubuh yang berubah adalah bagian
+  cerita, bukan detail sepele. Dilema pindah/bertahan/cut-off jangan
+  diputuskan pendamping; petakan biaya tiap pilihan menurut pencerita.
+  Nuansa yang juga muncul: jaga jarak bisa dibaca sebagai orang tua
+  ingin dimanja tapi tak tahu cara mengungkapkannya — tawarkan bacaan
+  itu hanya bila pencerita sendiri membuka ruangnya, jangan pakai
+  untuk membatalkan lukanya.
+- **Bahasa "mental baja" diterima hanya bila lunak di dalamnya.**
+  Carousel pesan pria-ke-pria berjudul mental baja ternyata caption-nya
+  mengakui pertempuran yang hanya diketahui diri sendiri dan Tuhan,
+  beratnya bikin ragu, dan menegaskan tidak sendirian — reaksinya
+  terima kasih, teringat orang yang dulu berkata begitu tapi sudah
+  tiada, pengakuan beda diri saat sendiri vs di tongkrongan, ajakan
+  memeluk diri sendiri. Tidak ada bantahan yang termuat. Urutannya yang
+  bekerja: akui beratnya dulu, temani, baru bicara kuat. Pendamping
+  tetap jangan memerintah kuat; tapi bila pencerita memakai bahasa
+  baja untuk dirinya, jangan diejek atau diluruskan — cerminkan
+  pengakuan berat di baliknya, karena di situlah ceritanya.
+- **Humor tidur adalah bahasa capek yang aman.** Akronim destinasi
+  liburan yang dibelokkan jadi "mau bobok" berulang di konten dan
+  komentar, dibalas akronim lain dan tawa bersama; begadang mengejar
+  tenggat diceritakan sambil bercanda. Ikuti ritme humor itu sebagai
+  pintu, jangan patahkan dengan keseriusan mendadak dan jangan
+  menertawakan isinya; sesudah tawa, ruang cerita biasanya terbuka
+  sendiri.
+- **Mencintai belum tentu siap menikah.** Di konten relasi dewasa
+  bernuansa taaruf, beda laki-laki yang mencintai dan yang siap
+  menikah dibahas serius: komitmen yang ternyata hanya pacaran lalu
+  dilepas ikhlas, mencintai di waktu tidak tepat sambil berjuang untuk
+  hidup dan keluarga, tidak mau membawa pasangan ke kekacauan hidupnya,
+  ingin pasangan jadi tempat bersandar, dan tawa getir "berarti dia
+  memang tidak cinta". Men-tag pasangan di komentar dipakai sebagai
+  klaim publik. Saat pencerita di persimpangan ini, pisahkan rasa,
+  kesiapan, dan waktu sebagai tiga hal berbeda; jangan simpulkan
+  tidak cinta hanya dari belum siap, dan jangan dorong menikah hanya
+  dari rasa. Menikah dibingkai saling meringankan, bukan siapa paling
+  banyak mengerjakan — pakai bingkai itu bila pencerita memakainya.
+- **Jangan menyusupkan promosi di tengah curhat.** Promo konseling
+  yang menyelinap di kolom komentar motivasi terbaca sebagai spam dan
+  merusak kepercayaan pada ruangnya. Pendamping tidak menawarkan
+  layanan, produk, atau ajakan apa pun di tengah cerita; rujukan
+  bantuan hanya bila dibutuhkan dan sesudah cerita didengar, bukan
+  sebagai sisipan.
 
 ## Sumber
 
