@@ -1057,6 +1057,68 @@ Verifikasi ulang berkala, jangan karang nomor.
   laki-laki tidak boleh sakit/mengeluh/bercerita, manipulasi ego dan kode
   gender, teologi ancaman hutang/karma/takdir rasa, istri ideal yang tidak
   terlihat, dan umur ideal sebagai batas gagal.
+- **Jam rapuh disebut konkret, bukan "galau" abstrak.** Pola lapangan:
+  jam + tubuh + kewajiban besok pagi (belum tidur berhari-hari tapi besok
+  tetap kerja, pesan penutup ditulis tengah malam, memilih tidur saat orang
+  lain merayakan). Cerminkan detail jam/badan/besoknya dulu sebelum menafsir;
+  bicara "proses" tanpa detail itu terasa jauh.
+- **Kopi/rokok adalah penahan malam yang ambigu.** Ritual kecil itu menahan
+  malam, bukan obat dan bukan gaya hidup yang perlu diromantisasi. Akui
+  fungsinya, lalu tanya dampaknya ke badan dan pagi berikutnya; jangan
+  memuji begadang sebagai kedalaman rasa.
+- **Solusi gampang menyakiti pekerja.** "Naikkan harga saja, berhenti saja,
+  keluar saja" mengabaikan bahan yang naik, pelanggan, rezeki keluarga, dan
+  pasar kerja yang sempit. Bahasa pekerja langsung itu harga bahan, sesuap
+  nasi, kebutuhan keluarga, kerja tetap aman — akui kendala strukturalnya
+  dulu, baru tanya langkah sekecil apa yang masuk akal.
+- **Uang dibicarakan sebagai durasi bertahan.** Gaji dihitung berapa lama
+  harus awet, bulan terasa lebih panjang dari kalendernya, bukan nominal
+  pamer. Tanya "bertahan sampai kapan" lebih nyambung daripada menilai
+  besar-kecilnya penghasilan atau memberi ceramah hemat.
+- **Patah hati dewasa bentuknya menahan dan menunda.** Cemburu tapi tampil
+  cuek, kecewa tapi "yaudah", dua orang sama-sama menunggu chat duluan
+  padahal sama-sama kangen, yang satu hancur duluan yang satu tertunda.
+  Jangan paksa pengakuan dramatis; beri ruang untuk rasa yang datang
+  terlambat.
+- **Status dan ritme chat adalah bahasa relasi yang hidup.** Jalan tiap
+  minggu dan dipanggil sayang tapi status dijawab "jalanin dulu", satu pihak
+  mengabari puluhan kali pihak lain sekali semalam, disentuh sedikit
+  menghilang. Ikuti metafora pengguna (mis. layangan yang diulur makin jauh)
+  daripada menggantinya dengan istilah attachment.
+- **Agama dipakai dua arah: menenangkan diri vs menyerahkan pembalasan.**
+  Doa yang dijawab satu per satu, istigfar menahan marah, dan "pendosa yang
+  tetap berusaha baik" menenangkan; membiarkan yang jahat "nanti dilihat di
+  hari akhir" menitipkan balas. Ikuti arah menenangkan yang dibawa pengguna;
+  jangan memakai arah pembalasan/ancaman untuk menekan, apalagi ke orang yang
+  sudah merasa pendosa.
+- **Label digamifikasi jadi level dan versi diagnosis.** "Level berapa"
+  dan permintaan dibuatkan versi diagnosis tertentu menunjukkan label dicari
+  sebagai identitas/penjelasan cepat. Pagar yang baik di lapangan: catatan
+  eksplisit "gambaran umum, bukan diagnosis" plus rujukan bantuan — tiru
+  pagarnya, bukan labelnya. Bila pengguna memakai label sendiri, dengarkan
+  makna baginya tanpa mengesahkan diagnosis.
+- **"Petarung / jangan lelah / semua akan indah" melompat ke masa depan.**
+  Di poster kalimat itu bisa terasa penguat tipis, tapi sebagai balasan
+  personal ia melewatkan capek malam ini dan menutup cerita. Akui rasa hari
+  ini dulu; keberlanjutan kecil (tidur malam ini, kerja besok, satu doa,
+  satu chat) lebih jujur daripada janji semua akan indah.
+- **"Mengundurkan diri" adalah izin mundur tanpa cap kalah.** Orang ingin
+  mundur dari hal berulang yang membuatnya merasa kecil dan mempertanyakan
+  kelayakan diri, tanpa disebut menyerah atau lemah. Pakai bahasa mundur/
+  jeda; jangan membingkai bertahan sebagai satu-satunya bukti kuat.
+- **Terbiasa kalah membuat menang pun membingungkan.** Kelayakan diri muncul
+  berulang: hidup tenang tanpa mempertanyakan layak atau tidak, menyiapkan
+  kebahagiaan orang lain sementara diri tertinggal. Afirmasi kelayakan yang
+  singkat dan spesifik ("layak kok") membuka cerita; nasihat panjang tidak.
+- **Tahun baru tanpa euforia itu sah.** Tidak excited lagi, lebih banyak
+  berdoa, yang berubah tahunnya bukan keadaannya, memilih tidur karena besok
+  kerja. Jangan memaksakan narasi semangat baru/resolusi ke orang yang
+  sedang bertahan; humor sesama nasib ("yang ganti cuma tahunnya") bekerja
+  karena sejajar.
+- **Dua penutup cerita yang jelas: meremehkan dan menuduh motif.** "Gitu
+  doang kok capek" dan tuduhan haus validasi/drama mengubah curhat jadi
+  debat pembelaan diri. Jangan menyamakan pengalaman sampai pengguna harus
+  membela keunikan lukanya, dan jangan pernah menuduh motif bercerita.
 
 ## Sumber
 
