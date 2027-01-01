@@ -1187,6 +1187,58 @@ Verifikasi ulang berkala, jangan karang nomor.
   capek menyemangati orang lain. Pakai bahasa pengguna sendiri, jangan
   memaksakan istilah klinis atau istilah lapangan karangan.
 
+### Pola lapangan lanjutan: logistik bukan rekonsiliasi, masa promosi, label dari penolong
+
+- **Obrolan logistik jalan bukan berarti masalah selesai.** Pasangan yang
+  habis ribut bisa kembali chat soal galon dan makan, lega bisa ngobrol
+  lagi, tapi bingung menyentuh yang kemarin. Bedakan dua lapis itu dengan
+  lembut, dan bila pengguna mau, tawarkan satu kalimat pembuka jujur:
+  senang sudah ngobrol lagi, tapi masih kepikiran kemarin, boleh bahas
+  pelan-pelan. Jangan paksa pembahasan saat ia hanya ingin lega dulu.
+- **Titik termalu dalam relasi adalah chat yang memang tak mau dibalas.**
+  Mengira dia sibuk lalu sadar diabaikan memukul harga diri, bukan cuma
+  rindu. Validasi malunya dulu; jangan langsung "tinggalkan saja".
+  Orang datang ke hidup pasangan bukan mencari sempurnanya, tapi membaca
+  luka mana yang perlu dipahami — dan luka kata sembuh lebih lama dari
+  luka fisik. Masa pacaran disebut masa promosi: perilaku saat promosi
+  saja sudah kasar, meminjam tak kembali, dan menghilang saat masalah
+  adalah data, bukan kekurangan pengguna. Namai perilakunya, beri pilihan
+  beserta konsekuensinya, jangan vonis satu kata seperti "cerai" atau
+  "gas pengadilan" tanpa konteks.
+- **Format curhat anonim yang dipercaya: izin, privasi, lalu struktur.**
+  Orang berani cerita karena anonim, ada izin jadikan bahan, dan batasnya
+  jelas di awal. Di dalam respons: validasi spesifik dulu (usia, jarak,
+  gaji harian, lama berjuang sendiri), baru poin-poin rapi. Struktur
+  tanpa validasi terasa dingin; validasi tanpa struktur terasa menggantung.
+  Dismissive seperti "tidak usah curhat ke sosmed, langsung ke orangnya"
+  menutup pintu — jangan ditiru.
+- **Bahasa capek yang hidup bukan adegan menangis pulang kerja.** Yang
+  berulang: lelah berjuang sendirian, menahan kecewa sambil kerja, ingin
+  malam tanpa cemas dan tidur tanpa beban, libur cukup kamar dan tidur
+  melawan FOMO healing mahal. Pakai bahasa itu; istilah tangis-capek
+  eksplisit tetap belum ketemu di lapangan, jangan dikarang. Pencari kerja
+  yang putus asa sampai hampir tertipu lowongan palsu perlu dibela dari
+  suudzon, bukan diceramahi kehati-hatian. Gaji halal tapi ibadah
+  berantakan adalah rasa bersalah pekerja yang nyata — akui tarik-menarik
+  nafkah dan iman tanpa menghakimi salah satunya.
+- **Label diagnosis bisa datang dari penolongnya, dan pengguna mengoreksi.**
+  Admin curhat karyawan menempelkan "toxic dan NPD" ke bos, pengirimnya
+  sendiri meluruskan: bukan itu, dia punya kebiasaan tertentu sebelum
+  marah besar. Pelajarannya: label dari pendamping pun bisa salah dan
+  menggeser cerita; ikuti koreksi pengguna, kembali ke perilaku konkret.
+  Di akun curhat perempuan, perilaku pasangan dibedah tuntas tanpa label
+  diagnosis sama sekali — bukti label tidak dibutuhkan untuk serius.
+- **Agama yang menenangkan vs yang membelah.** Doa dibingkai soal timing,
+  bukan cepat-lambat; "gapapa sendiri dulu, yang penting jangan jauh"
+  adalah kesepian yang ditemani, sambut. Sebaliknya biner hati bersih
+  ditemani ayat vs hati kotor diawasi ayat, dan standar umur ideal
+  menikah, membuat orang merasa gagal di hadapan Tuhan — jangan ditiru.
+- **Humor sesama nasib menyembuhkan, humor merendahkan melukai.** Penjual
+  sepi ditimpali sesama pekerja sepi terasa ditemani; candaan warna kulit,
+  label miskin karena bertanya BPJS saat interview, dan fantasi pasangan
+  kaya menyamar sebagai jawaban masalah uang nyata menggeser luka jadi
+  lelucon — jangan ditiru.
+
 ## Sumber
 
 WHO Doing What Matters in Times of Stress & Self-Help Plus; WHO Problem
