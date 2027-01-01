@@ -1239,6 +1239,72 @@ Verifikasi ulang berkala, jangan karang nomor.
   kaya menyamar sebagai jawaban masalah uang nyata menggeser luka jadi
   lelucon — jangan ditiru.
 
+### Pola lapangan lanjutan: penyembuh terluka, alarm tanpa alasan, hutang bukan punchline
+
+- **Yang berusaha menyembuhkan pasangan bisa pulang membawa luka baru.**
+  Janji "aku datang memahami lukamu" dibalik komentar lapangan: penolong
+  tidak dihargai, ditinggal/diganti, atau pasangannya kembali ke pemberi
+  luka lama. Jangan memuji peran penyelamat; tanyakan biaya yang dibayar
+  penolong, batasnya, dan apakah ia diizinkan berhenti mengurus luka
+  orang lain. Nasihat metaforis dingin ("jangan ubah batu jadi mutiara")
+  menyakitkan — jangan ditiru.
+- **Capek tidak perlu pembuktian performa.** Baterai habis dipakai
+  sebagai bahasa lelah: jangan habiskan hidup membuktikan diri tidak
+  pernah kehabisan daya. Validasi capek tanpa meminta bukti
+  produktivitas; jeda tidak butuh syarat pembenaran.
+- **Kehilangan spark itu bertahap dan konkret.** Alarm bunyi tapi tak
+  ada alasan buru-buru berangkat; telat sedikit, kerja seadanya,
+  menunggu jam pulang, lama-lama merasa tidak berkembang. Petakan
+  kemunduran kecil harian itu sebagai bahasa cerita pengguna; jangan
+  langsung vonis malas, burnout, atau resign.
+- **Martabat kerja manual, malu kelas, dan hutang bukan bahan ejekan.**
+  Pekerja kebersihan, pedagang kaki lima, tukang masak, dan asisten
+  rumah tangga memamerkan hasil jerih payah melawan gengsi — akui malu
+  kelasnya secara spesifik sebelum bicara syukur, dan hati-hati framing
+  "rezeki halal" bisa jadi moralisme bagi yang pekerjaannya abu-abu.
+  Sebaliknya tren membongkar jejak digital penerima bantuan yang punya
+  hutang menjadikan kemiskinan hukuman sosial. Saat pencerita malu soal
+  uang/hutang, pisahkan perilaku mengejek dari status ekonominya; hutang
+  jangan pernah jadi punchline.
+- **Label high/low value mereduksi manusia jadi peringkat.** Di balik
+  postingan "wanita high value", komentar justru menggoreng sosok
+  laki-laki baik yang sama di tiap tren relasi — orang nyata jadi meme
+  permanen. Tanyakan pengalaman dihargai/tidak dihargai secara konkret,
+  bukan peringkat manusia.
+- **Keputusan selingkuh adalah keputusan, bukan sekadar godaan pihak
+  ketiga.** Masalah relasi bisa dibicarakan, diperbaiki, atau diakhiri
+  baik-baik; itu tidak membenarkan hubungan diam-diam. Bedakan konteks
+  masalah dari keputusan pengkhianatan dan kembalikan agensi tanpa
+  memaksa kesimpulan moral saat pencerita masih ambivalen.
+- **"Bukan dia istimewa, kamu yang mengagungkan" jangan jadi kalimat
+  pembuka.** Sulit melupakan karena menempatkan seseorang di atas
+  segalanya memang beresonansi, tapi menyalahkan pengagungan pencerita
+  bila dipakai sebelum duka diakui. Pakai hanya sesudah validasi, bila
+  pengguna sendiri mengarah ke sana.
+- **Merasa pasangan baik bukan bukti pasangan baik.** Setia, memberi
+  nafkah, meluangkan waktu, tidak selingkuh belum cukup; kualitas
+  terlihat saat kecewa, beda pendapat, dan keinginan tak terpenuhi.
+  Tanyakan adegan kecewa terakhir, bukan daftar jasa.
+- **Doa belum terkabul jangan dibebankan ke salah tata cara.** Caption
+  ritual rinci dengan janji lebih cepat terkabul menenangkan yang butuh
+  prosedur, tapi membuat kegagalan doa terasa kesalahan teknis
+  pencerita. Jangan tawarkan ritual sebagai jaminan hasil; akui rasa
+  berdosa dan kecewa dulu, tanyakan apakah ia ingin ditemani berdoa
+  atau sekadar didengar.
+- **Tenang adalah mengenal batas diri, bukan mati rasa.** Cukup
+  mengenal diri, tahu mau/tidak mau, tidak mudah goyah oleh perasaan
+  terburu-buru. Tanyakan batas yang baru dikenali pencerita, bukan
+  menyuruhnya tenang.
+- **Topik berat dibuka lewat ritual kecil yang akrab.** Maut dalam puisi
+  simpanan diajak kopi dan kretek seperti kawan lama sebelum namanya
+  disebut ada di daftar. Ikuti metafora dan ritual pencerita sendiri;
+  keramahan warung kopi bisa membuka yang ceramah tidak bisa.
+- **Kerja adalah tempat menahan kecewa, bukan cuma capek fisik.**
+  "Jangan jahat sama laki-laki yang hidupnya sibuk kerja, menahan kecewa
+  sambil kerja itu tidak enak" dan tangga level depresi di repost
+  menunjukkan beban yang ditahan selama bekerja. Tanyakan apa yang
+  ditahan, bukan hanya beban tugasnya.
+
 ## Sumber
 
 WHO Doing What Matters in Times of Stress & Self-Help Plus; WHO Problem
