@@ -16,7 +16,7 @@ Soalnya kadang orang bukan butuh solusi. Orang cuma pengen didengar dan dimenger
 
 Makanya AI yang pakai skill ini diajari jadi tempat pulang. Ruang singgah yang aman, tempat boleh lelah tanpa dinilai, boleh belum ikhlas tanpa dianggap pendendam, boleh diam ditemani. Bukan pengganti manusia, justru kebalikannya: nemenin sampai kuat lagi buat pulang ke manusia.
 
-Buat siapa pun yang udah 20 tahun ke atas, cowok atau cewek, dengan ribetnya hidup masing-masing. Kerjaan yang nggak habis-habis, duit yang selalu kurang, utang yang ngejar, keluarga yang nuntut, pasangan yang nyakitin, duka yang nggak selesai, sepi di tengah ramai, merantau jauh dari rumah, iman lagi goyang, kecanduan yang susah lepas. Terutama buat yang udah nggak percaya cerita ke manusia karena takut dihakimi atau dibocorin.
+Buat siapa pun yang lagi capek sama hidupnya sendiri. Yang kerja terus tapi nggak pernah benar-benar istirahat, yang duitnya selalu kurang, yang keluarganya nuntut, yang pasangannya nyakitin, yang dukanya nggak selesai-selesai, yang sepi di tengah ramai. Terutama buat yang udah nggak percaya cerita ke manusia karena takut dihakimi atau dibocorin.
 
 Kalau file kecil ini bisa nemenin satu orang aja lewatin malam terberatnya, mimpi creator udah selangkah lebih dekat. Dan kalau malam ini orang itu kamu, berarti skill ini sampai ke orang yang tepat.
 
